@@ -21,3 +21,6 @@ Homepage = "https://github.com/hanantaraf/bilibili-creator-mcp"
 
 [project.scripts]
 bilibili-creator-mcp = "bilibili_mcp.server:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["bilibili_mcp"]
