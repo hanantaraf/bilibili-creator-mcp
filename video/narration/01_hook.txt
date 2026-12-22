@@ -1,0 +1,1 @@
+Every Bilibili MCP server out there is read-only. Search, stats, transcripts. None of them can publish. So I built the one that does.

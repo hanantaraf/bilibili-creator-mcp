@@ -17,6 +17,10 @@ none of the read-only servers implement.
 Built and dogfooded on a real bilingual AI-education channel
 (23 videos published through this exact code path).
 
+### Demo (57s)
+
+https://github.com/hanantaraf/bilibili-creator-mcp/raw/main/video/p4_demo.mp4
+
 ### Tools
 
 | Tool | What it does | Auth |
@@ -83,6 +87,10 @@ Read-only tools work with no cookies at all.
 
 本项目在一个真实的中英双语 AI 教程频道上开发并自用
 （23 条视频全部通过这条代码路径发布）。
+
+### 演示视频（57 秒）
+
+https://github.com/hanantaraf/bilibili-creator-mcp/raw/main/video/p4_demo.mp4
 
 ### 工具
 

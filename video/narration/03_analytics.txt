@@ -1,0 +1,1 @@
+Ask the agent: how is my channel doing? Real numbers, straight from the API — twenty-six videos, total views, likes, yesterday's growth. No dashboard needed.
