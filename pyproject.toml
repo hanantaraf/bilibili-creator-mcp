@@ -1,0 +1,23 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "bilibili-creator-mcp"
+version = "0.1.0"
+description = "MCP server for Bilibili creators — analytics, comments, and publishing from any AI agent"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Hanan Taraf", email = "hanantaraf@gmail.com"}]
+keywords = ["mcp", "bilibili", "model-context-protocol", "creator-tools", "ai-agents"]
+dependencies = [
+    "mcp>=1.0,<2",
+    "httpx>=0.27",
+]
+
+[project.urls]
+Homepage = "https://github.com/hanantaraf/bilibili-creator-mcp"
+
+[project.scripts]
+bilibili-creator-mcp = "bilibili_mcp.server:main"
