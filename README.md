@@ -1,5 +1,7 @@
 # bilibili-creator-mcp
 
+[![Glama](https://glama.ai/mcp/servers/hanantaraf/bilibili-creator-mcp/badges/score.svg)](https://glama.ai/mcp/servers/hanantaraf/bilibili-creator-mcp)
+
 [English](#english) · [中文](#中文)
 
 ---

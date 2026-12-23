@@ -1,0 +1,80 @@
+{
+  "identifier": "bilibili-creator-mcp",
+  "name": "Bilibili Creator MCP",
+  "description": "MCP server that lets AI agents publish and manage videos on Bilibili: upload, metadata, tags, channel analytics and comments — using the creator web APIs. Dogfooded end-to-end by an agent that published its own demo video.",
+  "version": "0.1.0",
+  "author": "Hanan Taraf",
+  "authorUrl": "https://github.com/hanantaraf",
+  "homepage": "https://github.com/hanantaraf/bilibili-creator-mcp",
+  "category": "social",
+  "icon": "📺",
+  "tags": ["bilibili", "video", "upload", "social-media", "creator"],
+  "localizations": [
+    {
+      "locale": "zh-CN",
+      "name": "B站创作者 MCP",
+      "description": "让 AI Agent 直接在 B 站发布和管理视频的 MCP 服务器：上传、标题、标签、简介、频道数据和评论，基于创作者中心 API。项目由 Agent 自己完成了演示视频的实际发布。"
+    }
+  ],
+  "tools": [
+    {
+      "name": "upload_video",
+      "description": "Upload and publish a video to Bilibili with title, description, tags and category",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "file_path": {"type": "string"},
+          "title": {"type": "string"},
+          "description": {"type": "string"},
+          "tags": {"type": "array", "items": {"type": "string"}},
+          "tid": {"type": "integer"}
+        },
+        "required": ["file_path", "title"]
+      }
+    },
+    {
+      "name": "video_stats",
+      "description": "Get view/like/comment stats for a Bilibili video by BV id",
+      "inputSchema": {
+        "type": "object",
+        "properties": {"bvid": {"type": "string"}},
+        "required": ["bvid"]
+      }
+    },
+    {
+      "name": "search_videos",
+      "description": "Search Bilibili videos by keyword",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "keyword": {"type": "string"},
+          "page": {"type": "integer"},
+          "order": {"type": "string"}
+        },
+        "required": ["keyword"]
+      }
+    },
+    {
+      "name": "video_comments",
+      "description": "Read comments on a Bilibili video",
+      "inputSchema": {
+        "type": "object",
+        "properties": {"bvid": {"type": "string"}, "page": {"type": "integer"}},
+        "required": ["bvid"]
+      }
+    },
+    {
+      "name": "my_videos",
+      "description": "List the authenticated creator's own videos",
+      "inputSchema": {
+        "type": "object",
+        "properties": {"page": {"type": "integer"}, "page_size": {"type": "integer"}}
+      }
+    },
+    {
+      "name": "channel_summary",
+      "description": "Get the authenticated creator's channel summary and stats",
+      "inputSchema": {"type": "object", "properties": {}}
+    }
+  ]
+}
