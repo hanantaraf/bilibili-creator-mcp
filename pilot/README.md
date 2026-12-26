@@ -2,9 +2,10 @@
 
 [中文说明](README.zh.md)
 
-**Status: recruiting — 0 / 5 observed users, 0 / 3 attributable quotes.**
-No adoption findings have been published yet. Empty data tables are intentional:
-participants and results will be added only after real observed sessions.
+**Status: closed and withdrawn on 2026-12-26 — 0 observed users, 0 attributable quotes.**
+Recruitment has ended before any sessions took place. No external-user adoption
+findings were produced. The empty data tables and protocol remain only as a
+historical record of the proposed methodology; please do not send availability.
 
 ## Purpose
 
@@ -12,8 +13,9 @@ Test whether people other than the author can install and use
 `bilibili-creator-mcp`. The pilot measures a concrete read-only workflow; it does
 not ask participants to upload videos or share account credentials.
 
-We are recruiting **five external users** for a 30-minute screen-shared session.
-Extra volunteers are welcome so that dropouts do not leave the cohort short.
+The original proposal sought **five external users** for 30-minute screen-shared
+sessions. That recruitment is now closed; the workflow below is retained only to
+document what was proposed.
 
 ## Who can join
 
@@ -70,17 +72,11 @@ what you would change. A quote counts toward the three-quote checkpoint only if
 you approve the exact wording and choose a public name or handle. You may decline
 attribution or decline quotation entirely without affecting participation.
 
-## Join
+## Original recruitment route — closed
 
-Comment on the [pilot recruitment issue](https://github.com/hanantaraf/bilibili-creator-mcp/issues/1)
-or email **hanantaraf@gmail.com** with:
-
-- your GitHub handle or public display name;
-- your time zone and two 30-minute availability windows;
-- your operating system and MCP client; and
-- whether you have used MCP before.
-
-Do not include credentials or private account information.
+The [pilot recruitment issue](https://github.com/hanantaraf/bilibili-creator-mcp/issues/1)
+is closed. Do not send availability or personal scheduling information. No
+sessions, quotes, or adoption report will be created under this withdrawn pilot.
 
 ## Evidence and publication
 

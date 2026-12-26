@@ -19,11 +19,12 @@ none of the read-only servers implement.
 Built and dogfooded on a real bilingual AI-education channel
 (23 videos published through this exact code path).
 
-### External-user pilot
+### External-user pilot — closed
 
-**Recruiting five external users for an observed, anonymous read-only workflow.**
-No Bilibili account, cookies, GPU, or uploads required. See the
-[participant guide and live evidence status](pilot/README.md).
+The proposed observed-user pilot was withdrawn on 2026-12-26 before any sessions.
+No external-user adoption evidence was collected. The
+[methodology and empty evidence files](pilot/README.md) remain for transparency;
+recruitment is closed.
 
 ### Demo (57s)
 
@@ -96,10 +97,10 @@ Read-only tools work with no cookies at all.
 本项目在一个真实的中英双语 AI 教程频道上开发并自用
 （23 条视频全部通过这条代码路径发布）。
 
-### 外部用户试点
+### 外部用户试点——已关闭
 
-**现招募 5 位外部用户参加观察式匿名只读工作流测试。**
-无需 B 站账号、cookie、GPU 或上传视频。请参阅[参与指南与实时证据状态](pilot/README.zh.md)。
+原定的观察式用户试点已于 2026-12-26 在任何会话开始前撤回，未收集外部用户采用证据。
+[拟定方法与空证据文件](pilot/README.zh.md)仅为透明记录而保留；招募已结束。
 
 ### 演示视频（57 秒）
 
