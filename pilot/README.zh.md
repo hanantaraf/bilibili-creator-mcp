@@ -64,7 +64,7 @@
 
 ## 报名
 
-在[试点招募 issue](https://github.com/hanantaraf/bilibili-creator-mcp/issues) 下留言，
+在[试点招募 issue](https://github.com/hanantaraf/bilibili-creator-mcp/issues/1) 下留言，
 或发送邮件至 **hanantaraf@gmail.com**，提供：
 
 - GitHub 账号或公开展示名称；

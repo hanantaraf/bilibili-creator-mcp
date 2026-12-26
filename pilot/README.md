@@ -72,7 +72,7 @@ attribution or decline quotation entirely without affecting participation.
 
 ## Join
 
-Comment on the [pilot recruitment issue](https://github.com/hanantaraf/bilibili-creator-mcp/issues)
+Comment on the [pilot recruitment issue](https://github.com/hanantaraf/bilibili-creator-mcp/issues/1)
 or email **hanantaraf@gmail.com** with:
 
 - your GitHub handle or public display name;
