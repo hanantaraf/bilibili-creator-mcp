@@ -19,6 +19,12 @@ none of the read-only servers implement.
 Built and dogfooded on a real bilingual AI-education channel
 (23 videos published through this exact code path).
 
+### External-user pilot
+
+**Recruiting five external users for an observed, anonymous read-only workflow.**
+No Bilibili account, cookies, GPU, or uploads required. See the
+[participant guide and live evidence status](pilot/README.md).
+
 ### Demo (57s)
 
 https://github.com/hanantaraf/bilibili-creator-mcp/raw/main/video/p4_demo.mp4
@@ -89,6 +95,11 @@ Read-only tools work with no cookies at all.
 
 本项目在一个真实的中英双语 AI 教程频道上开发并自用
 （23 条视频全部通过这条代码路径发布）。
+
+### 外部用户试点
+
+**现招募 5 位外部用户参加观察式匿名只读工作流测试。**
+无需 B 站账号、cookie、GPU 或上传视频。请参阅[参与指南与实时证据状态](pilot/README.zh.md)。
 
 ### 演示视频（57 秒）
 

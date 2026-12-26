@@ -1,0 +1,1 @@
+participant_id,session_date_utc,relationship,os,mcp_client,prior_mcp_experience,observation_complete,start_at_utc,mcp_ready_at_utc,first_complete_at_utc,repeat_complete_at_utc,end_at_utc,first_workflow_success,facilitator_assists,failure_count,independent_repeat_success,outcome,notes
