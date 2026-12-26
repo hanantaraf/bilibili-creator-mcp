@@ -19,6 +19,8 @@ none of the read-only servers implement.
 Built and dogfooded on a real bilingual AI-education channel
 (23 videos published through this exact code path).
 
+**Case study:** [English](case-studies/bilibili-creator-mcp-en.md) · [中文](case-studies/bilibili-creator-mcp-zh.md)
+
 ### External-user pilot — closed
 
 The proposed observed-user pilot was withdrawn on 2026-12-26 before any sessions.
